@@ -1,5 +1,3 @@
 # Stundenwerk – Updates
 
-Hier liegen nur die fertigen Installationsdateien von Stundenwerk (Mac und Windows) und die Versionsangaben, mit denen die App nach neuen Versionen sucht. Der Programmcode liegt nicht hier.
-
-Neueste Version: unter **Releases** rechts.
+Hier holt sich eine installierte Stundenwerk-App ihre Updates ab. Die Pakete sind verschlüsselt und nur mit einer bereits installierten Stundenwerk-App nutzbar; eine Installation ist von hier aus nicht möglich. Der Programmcode liegt nicht hier.
